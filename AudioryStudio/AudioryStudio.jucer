@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="c144OK" name="AudioryStudio" projectType="guiapp" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1">
+  <MAINGROUP id="uIEMxr" name="AudioryStudio">
+    <GROUP id="{45EE7D86-5CD6-A40C-FF83-1DDE20F12531}" name="Source">
+      <FILE id="ZpQDQW" name="Main.cpp" compile="1" resource="0" file="Source/Main.cpp"/>
+      <FILE id="e4jXuB" name="MainComponent.h" compile="0" resource="0" file="Source/MainComponent.h"/>
+      <FILE id="q2d2E8" name="MainComponent.cpp" compile="1" resource="0"
+            file="Source/MainComponent.cpp"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES/>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1"/>
+  <EXPORTFORMATS>
+    <VS2026 targetFolder="Builds/VisualStudio2026">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="AudioryStudio"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="AudioryStudio"/>
+      </CONFIGURATIONS>
+    </VS2026>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
